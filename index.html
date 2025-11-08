@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANEGSO - Fundación de Ayuda Social</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="js/main.js"></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <a href="index.html">ANEGSO</a>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="quienes-somos.html" class="nav-link">Quiénes Somos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="mision-vision-valores.html" class="nav-link">Misión, Visión y Valores</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="proyectos.html" class="nav-link">Proyectos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contacto" class="nav-link">Contacto</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="video-container">
+                <video autoplay muted loop id="bg-video">
+                    <source src="https://v1.pinimg.com/videos/mc/720p/d2/b0/1a/d2b01af048f701626c8b4c2a8070474a.mp4" type="video/mp4">
+                </video>
+                <div class="overlay"></div>
+            </div>
+            <div class="hero-content">
+                <div class="container">
+                    <h1 class="hero-title">ANEGSO</h1>
+                    <h2 class="hero-subtitle">Fundación de Ayuda Social</h2>
+                    <p class="hero-description">Trabajando juntos para construir un mundo mejor, ayudando a quienes más lo necesitan</p>
+                    <div class="hero-buttons">
+                        <a href="proyectos.html" class="btn btn-primary">Conoce Nuestros Proyectos</a>
+                        <a href="#contacto" class="btn btn-secondary">Colabora con Nosotros</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-count="1000">0</div>
+                    <div class="stat-label">Personas Ayudadas</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="50">0</div>
+                    <div class="stat-label">Proyectos Completados</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="25">0</div>
+                    <div class="stat-label">Comunidades Impactadas</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="10000">0</div>
+                    <div class="stat-label">Horas de Voluntariado</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Showcase Section -->
+    <section class="projects-showcase">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Proyectos Destacados</h2>
+                <div class="divider"></div>
+                <p class="section-subtitle">Iniciativas que transforman vidas en comunidades vulnerables</p>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://i.pinimg.com/1200x/17/13/6b/17136bebb40d0faf881cfb44bb4badc1.jpg" alt="Proyecto Calles con Esperanza">
+                        <div class="project-overlay">
+                            <div class="project-tech">
+                                <span>Solidaridad</span>
+                                <span>Comunidad</span>
+                                <span>Apoyo</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Calles con Esperanza</h3>
+                        <p class="project-description">Programa de ayuda integral para personas en situación de calle, que incluye distribución de alimentos, ropa de abrigo, kits de higiene y orientación para acceder a servicios sociales.</p>
+                        <div class="project-stats">
+                            <div class="project-stat">
+                                <span class="stat-number">150+</span>
+                                <span class="stat-label">Personas</span>
+                            </div>
+                            <div class="project-stat">
+                                <span class="stat-number">2021</span>
+                                <span class="stat-label">Desde</span>
+                            </div>
+                        </div>
+                        <a href="proyectos.html" class="project-link">
+                            <span>Ver Proyecto</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://i.pinimg.com/1200x/dd/f0/fc/ddf0fce55f88ccfe614006102ab1a691.jpg" alt="Proyecto Sonrisas Navideñas">
+                        <div class="project-overlay">
+                            <div class="project-tech">
+                                <span>Niños</span>
+                                <span>Navidad</span>
+                                <span>Felicidad</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Sonrisas Navideñas</h3>
+                        <p class="project-description">Campaña anual que busca asegurar que niños en situación de pobreza reciban un regalo en Navidad. Recolectamos juguetes nuevos y organizamos eventos especiales para distribuirlos.</p>
+                        <div class="project-stats">
+                            <div class="project-stat">
+                                <span class="stat-number">300+</span>
+                                <span class="stat-label">Juguetes</span>
+                            </div>
+                            <div class="project-stat">
+                                <span class="stat-number">2020</span>
+                                <span class="stat-label">Desde</span>
+                            </div>
+                        </div>
+                        <a href="proyectos.html" class="project-link">
+                            <span>Ver Proyecto</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://i.pinimg.com/1200x/65/8e/8f/658e8fe6f6fde5656c959b6e1db2bc47.jpg" alt="Proyecto Alimentos para Todos">
+                        <div class="project-overlay">
+                            <div class="project-tech">
+                                <span>Alimentación</span>
+                                <span>Solidaridad</span>
+                                <span>Comunidad</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Alimentos para Todos</h3>
+                        <p class="project-description">Programa de recolección y distribución de alimentos para familias en situación de vulnerabilidad. Trabajamos con donantes y voluntarios para llevar comida a quienes más lo necesitan.</p>
+                        <div class="project-stats">
+                            <div class="project-stat">
+                                <span class="stat-number">500+</span>
+                                <span class="stat-label">Familias</span>
+                            </div>
+                            <div class="project-stat">
+                                <span class="stat-number">2022</span>
+                                <span class="stat-label">Desde</span>
+                            </div>
+                        </div>
+                        <a href="proyectos.html" class="project-link">
+                            <span>Ver Proyecto</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://i.pinimg.com/1200x/6a/11/e2/6a11e25b980406d3a9c0b7f2fe948841.jpg" alt="Proyecto Educación con Futuro">
+                        <div class="project-overlay">
+                            <div class="project-tech">
+                                <span>Educación</span>
+                                <span>Futuro</span>
+                                <span>Oportunidades</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Educación con Futuro</h3>
+                        <p class="project-description">Iniciativa de apoyo educativo y material escolar para niños y jóvenes en situación de vulnerabilidad. Proporcionamos útiles, uniformes y apoyo académico para garantizar su educación.</p>
+                        <div class="project-stats">
+                            <div class="project-stat">
+                                <span class="stat-number">200+</span>
+                                <span class="stat-label">Estudiantes</span>
+                            </div>
+                            <div class="project-stat">
+                                <span class="stat-number">2023</span>
+                                <span class="stat-label">Desde</span>
+                            </div>
+                        </div>
+                        <a href="proyectos.html" class="project-link">
+                            <span>Ver Proyecto</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="projects-cta">
+                <a href="proyectos.html" class="btn btn-primary">
+                    Ver Todos los Proyectos
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+        <section class="about-preview">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Sobre ANEGSO</h2>
+                    <div class="divider"></div>
+                    <p class="section-subtitle">Un colectivo empresarial comprometido con el cambio social</p>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Somos un grupo de amigos unidos por la misma pasión: ayudar a quienes más lo necesitan. A través de diferentes actividades y proyectos, buscamos generar un impacto positivo en nuestra comunidad.</p>
+                        <p>Nuestra labor se enfoca en personas en situación de calle, niños en situación de pobreza, y otras causas que necesitan nuestra atención y apoyo.</p>
+                        <a href="quienes-somos.html" class="btn btn-outline">Conoce Más</a>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://i.pinimg.com/1200x/65/8e/8f/658e8fe6f6fde5656c959b6e1db2bc47.jpg" alt="Equipo ANEGSO trabajando">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects-preview">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Nuestros Proyectos</h2>
+                    <div class="divider"></div>
+                    <p class="section-subtitle">Iniciativas que transforman vidas</p>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://i.pinimg.com/1200x/dd/f0/fc/ddf0fce55f88ccfe614006102ab1a691.jpg" alt="Proyecto de ayuda a personas en situación de calle">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Ayuda a Personas en Situación de Calle</h3>
+                            <p class="project-description">Proporcionamos alimentos, ropa y apoyo a personas sin hogar en nuestra comunidad.</p>
+                            <a href="proyectos.html#calle" class="project-link">Ver Más</a>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://i.pinimg.com/1200x/17/13/6b/17136bebb40d0faf881cfb44bb4badc1.jpg" alt="Proyecto de regalos de navidad para niños">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Juguetes por Navidad</h3>
+                            <p class="project-description">Recolectamos y distribuimos juguetes para niños en situación de pobreza durante las fiestas.</p>
+                            <a href="proyectos.html#navidad" class="project-link">Ver Más</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="projects-cta">
+                    <a href="proyectos.html" class="btn btn-primary">Ver Todos los Proyectos</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Lo Que Dicen de Nosotros</h2>
+                    <div class="divider"></div>
+                    <p class="section-subtitle">Testimonios de quienes han sido parte de nuestro impacto</p>
+                </div>
+                <div class="testimonials-slider">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">❝</div>
+                            <p class="testimonial-text">ANEGSO transformó completamente nuestra comunidad. Su dedicación y compromiso con las personas más vulnerables es realmente inspirador.</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&h=100&q=80" alt="María González" class="author-avatar">
+                                <div class="author-info">
+                                    <h4 class="author-name">María González</h4>
+                                    <p class="author-role">Líder Comunitaria</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">❝</div>
+                            <p class="testimonial-text">Como voluntario, he visto de primera mano el impacto real que ANEGSO genera. Cada proyecto está cuidadosamente planeado y ejecutado.</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&h=100&q=80" alt="Carlos Rodríguez" class="author-avatar">
+                                <div class="author-info">
+                                    <h4 class="author-name">Carlos Rodríguez</h4>
+                                    <p class="author-role">Voluntario</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">❝</div>
+                            <p class="testimonial-text">La transparencia y profesionalismo de ANEGSO me convencieron para donar regularmente. Sé que mi contribución llega a quienes realmente la necesitan.</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&h=100&q=80" alt="Ana Martínez" class="author-avatar">
+                                <div class="author-info">
+                                    <h4 class="author-name">Ana Martínez</h4>
+                                    <p class="author-role">Donante</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonials-controls">
+                    <button class="testimonial-prev">‹</button>
+                    <button class="testimonial-next">›</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">¿Quieres ayudarnos a cambiar vidas?</h2>
+                    <p class="cta-description">Tu apoyo, sea grande o pequeño, marca una diferencia real en la vida de quienes más lo necesitan.</p>
+                    <div class="cta-buttons">
+                        <a href="#contacto" class="btn btn-primary">Hazte Voluntario</a>
+                        <a href="#contacto" class="btn btn-secondary">Donar</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter-section">
+            <div class="container">
+                <div class="newsletter-content">
+                    <div class="newsletter-text">
+                        <h2 class="newsletter-title">Mantente Informado</h2>
+                        <p class="newsletter-description">Suscríbete a nuestro newsletter para recibir actualizaciones sobre nuestros proyectos y oportunidades de voluntariado.</p>
+                    </div>
+                    <div class="newsletter-form">
+                        <form class="newsletter-form-inner">
+                            <div class="form-group">
+                                <input type="email" placeholder="Tu correo electrónico" required>
+                                <button type="submit" class="btn btn-primary">Suscribirse</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-futuristic">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Conecta con Nosotros</h2>
+                    <div class="divider"></div>
+                    <p class="section-subtitle">Estamos aquí para transformar realidades juntos</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info-futuristic">
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <p>info@anegso.org</p>
+                            </div>
+                            <div class="contact-glow"></div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Teléfono</h3>
+                                <p>+57 312 773 8876</p>
+                            </div>
+                            <div class="contact-glow"></div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Ubicación</h3>
+                                <p>Medellín, Colombia</p>
+                            </div>
+                            <div class="contact-glow"></div>
+                        </div>
+                    </div>
+                    <div class="contact-form-futuristic">
+                        <div class="form-header">
+                            <h3>Envíanos un Mensaje</h3>
+                            <p>Estamos listos para escuchar tus ideas y propuestas</p>
+                        </div>
+                        <form id="contact-form">
+                            <div class="form-group-futuristic">
+                                <input type="text" id="name" name="name" required>
+                                <label for="name">Tu Nombre Completo</label>
+                                <div class="form-line"></div>
+                            </div>
+                            <div class="form-group-futuristic">
+                                <input type="email" id="email" name="email" required>
+                                <label for="email">Correo Electrónico</label>
+                                <div class="form-line"></div>
+                            </div>
+                            <div class="form-group-futuristic">
+                                <input type="text" id="subject" name="subject" required>
+                                <label for="subject">Asunto del Mensaje</label>
+                                <div class="form-line"></div>
+                            </div>
+                            <div class="form-group-futuristic">
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                                <label for="message">Tu Mensaje</label>
+                                <div class="form-line"></div>
+                            </div>
+                            <button type="submit" class="btn-futuristic">
+                                <span>Enviar Mensaje</span>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                    <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Futuristic Footer -->
+    <footer class="footer-futuristic">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3>COLECTIVO <span>ANEGSO</span></h3>
+                        <p>Innovación social con impacto real. Transformando comunidades a través de tecnología y compromiso.</p>
+                    </div>
+                    <div class="footer-social">
+                        <h4>Conecta con Nosotros</h4>
+                        <div class="social-grid">
+                            <a href="#" class="social-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                    <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" fill="currentColor"/>
+                                </svg>
+                                <span>Twitter</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.042-3.441.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001 12.017.001z" fill="currentColor"/>
+                                </svg>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" fill="currentColor"/>
+                                </svg>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" fill="currentColor"/>
+                                </svg>
+                                <span>Facebook</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <div class="footer-links-grid">
+                        <div class="footer-column">
+                            <h4>Navegación</h4>
+                            <ul>
+                                <li><a href="index.html">Inicio</a></li>
+                                <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+                                <li><a href="proyectos.html">Proyectos</a></li>
+                                <li><a href="mision-vision-valores.html">Misión y Visión</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-column">
+                            <h4>Proyectos</h4>
+                            <ul>
+                                <li><a href="#">Educación Digital</a></li>
+                                <li><a href="#">AgroTech</a></li>
+                                <li><a href="#">Salud Móvil</a></li>
+                                <li><a href="#">Sostenibilidad</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-column">
+                            <h4>Contacto</h4>
+                            <ul>
+                                <li><a href="mailto:info@anegso.org">info@anegso.org</a></li>
+                                <li><a href="tel:+573001234567">+57 300 123 4567</a></li>
+                                <li><a href="#">Bogotá, Colombia</a></li>
+                                <li><a href="#">Únete al equipo</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <div class="footer-newsletter">
+                        <h4>Mantente Informado</h4>
+                        <p>Recibe las últimas actualizaciones de nuestros proyectos y oportunidades.</p>
+                        <form class="footer-form">
+                            <input type="email" placeholder="Tu correo electrónico" required>
+                            <button type="submit">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                    <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" fill="currentColor"/>
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-divider"></div>
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Colectivo ANEGSO. Todos los derechos reservados.</p>
+                    <div class="footer-legal">
+                        <a href="#">Privacidad</a>
+                        <a href="#">Términos</a>
+                        <a href="#">Cookies</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
